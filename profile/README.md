@@ -1,62 +1,59 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/R-M-Studio/brand-identity/main/docs/assets/logo/svg/rm-horizontal-white.svg">
-  <img src="https://raw.githubusercontent.com/R-M-Studio/brand-identity/main/docs/assets/logo/svg/rm-horizontal-black.svg" alt="R & M Studio" width="420">
-</picture>
+<a href="https://rymstudio.com.mx">
+  <img src="https://rymstudio.com.mx/og-image.png" alt="R & M Studio — Hacemos tu página web" width="720">
+</a>
 
-### Estrategia, diseño y desarrollo web
+# Estrategia · Diseño · Desarrollo web
 
-**Hacemos tu página web.**
+### Hacemos tu página web.
+
+Diseñamos y desarrollamos sitios que presentan tu marca con claridad y ayudan a tus clientes a dar el siguiente paso.
+
+[**Visita nuestro sitio ↗**](https://rymstudio.com.mx) &nbsp;·&nbsp; [**Escríbenos →**](mailto:hola@rymstudio.com.mx)
 
 </div>
 
-<br>
+---
 
-Creamos sitios que hacen visible el valor de una marca y facilitan el siguiente paso:
-contactar, contratar o comprar.
+## Lo que hacemos
 
-## Qué hacemos
+| 01 · Landing pages | 02 · Sitios corporativos | 03 · Experiencia digital |
+|:---|:---|:---|
+| Páginas enfocadas en presentar una oferta y facilitar el contacto. | Sitios claros para explicar quién eres, qué haces y cómo encontrarte. | Diseño editorial, interacción cuidada y adaptación a móvil. |
 
-- **Landing pages** enfocadas en lanzamiento y conversión
-- **Sitios corporativos** claros, rápidos y fáciles de administrar
-- **Diseño editorial y visual** consistente con la identidad de cada marca
-- **Metodología y herramientas reutilizables** para construir mejores productos digitales
+## Cómo trabajamos
 
-## Selección de proyectos
+- **Primero, claridad:** cada página organiza el mensaje alrededor de lo que necesita entender el visitante.
+- **Diseño con intención:** cuidamos tipografía, composición, movimiento y consistencia visual.
+- **Rápido y accesible:** priorizamos sitios ligeros, accesibles y cómodos de usar en móvil.
+- **Tecnología al servicio del proyecto:** usamos Astro y sitios estáticos cuando son la opción adecuada.
 
-| Proyecto | Qué contiene |
-|---|---|
-| [Sitio oficial](https://rymstudio.com.mx) | Landing del estudio, identidad visual y sistema de contacto |
-| [Herramientas internas](https://github.com/R-M-Studio/rm-studio-toolkit) | Utilidades técnicas y automatizaciones para el flujo de trabajo |
-| [Metodología para landings](https://github.com/R-M-Studio/website/tree/main/docs/methodology) | Investigación, retrospectiva y prompts reutilizables |
-| [Identidad de marca](https://github.com/R-M-Studio/brand-identity) | Estrategia, logotipo, tipografía, paleta y guía de uso |
-
-## Nuestra base
+## Identidad visual
 
 <div align="center">
 
-| Negro profundo | Blanco cálido | Lima editorial |
+| Negro profundo | Blanco cálido | Lima característica |
 |:---:|:---:|:---:|
-| `#070707` | `#F4F4F0` | `#C8F031` |
+| <img src="https://img.shields.io/badge/-%23070707?style=flat-square&labelColor=070707" alt="Muestra de negro profundo"> `#070707` | <img src="https://img.shields.io/badge/-%23F4F4F0?style=flat-square&labelColor=F4F4F0" alt="Muestra de blanco cálido"> `#F4F4F0` | <img src="https://img.shields.io/badge/-%23C8F031?style=flat-square&labelColor=C8F031" alt="Muestra de lima característica"> `#C8F031` |
 
 **Inter Tight** · **Instrument Serif**
 
 </div>
 
-Construimos con herramientas modernas y contenidos simples: HTML estático y Astro cuando conviene, JavaScript únicamente donde aporta valor, animación cuidada y accesibilidad desde el inicio.
+## Proyectos y recursos
 
-## Contacto
+- [Sitio oficial de R & M Studio](https://rymstudio.com.mx) — conoce el estudio y su enfoque.
+- [Identidad visual](https://github.com/R-M-Studio/brand-identity) — guía y recursos de marca (acceso restringido).
 
-- [rymstudio.com.mx](https://rymstudio.com.mx)
-- [hola@rymstudio.com.mx](mailto:hola@rymstudio.com.mx)
-
-<br>
+---
 
 <div align="center">
 
-**R & M Studio** · México
+**¿Tienes un proyecto en mente?**
 
-Diseñamos para que tu siguiente cliente entienda por qué eres la opción correcta.
+[rymstudio.com.mx](https://rymstudio.com.mx) &nbsp;·&nbsp; [hola@rymstudio.com.mx](mailto:hola@rymstudio.com.mx)
+
+**R & M Studio** · México
 
 </div>
